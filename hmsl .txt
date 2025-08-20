@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEP UP ACADEMY 🚀</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ff0000, #ff7300);
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2em;
+      margin: 10px 0 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #ff1a1a;
+      color: #fff;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff4d4d;
+      transform: scale(1.05);
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    h2 {
+      color: #ffcc00;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      font-size: 1.2em;
+    }
+    .stories {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 30px;
+      margin-top: 20px;
+    }
+    .cta {
+      margin-top: 40px;
+      font-size: 1.3em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 Как выйти на $300–500 в день 💸</h1>
+  <p>Продавая простые PDF 📑 и 7-секундные видео 🎥</p>
+  <a class="btn" href="https://t.me/+bLC5p1pgqI45MTY6" target="_blank">✈️ Присоединиться в Telegram</a>
+</header>
+
+<section>
+  <h2>🚀 Что ты получаешь:</h2>
+  <ul>
+    <li>✅ Бесплатные PDF, которые продают сами</li>
+    <li>✅ Автоматизация продаж через Instagram Direct 🤖</li>
+    <li>✅ Трафик из коротких 7-секундных Reels 🎬</li>
+    <li>✅ Готовые скрипты, чек-листы и шаблоны 📂</li>
+  </ul>
+</section>
+
+<section>
+  <h2>💡 Как работает метод:</h2>
+  <p><b>Freebies</b> → бесплатные PDF-лид-магниты для доверия</p>
+  <p><b>Automations</b> → авто-DM, которые продают за тебя</p>
+  <p><b>Traffic</b> → Reels + реклама по $5/день 💵</p>
+</section>
+
+<section class="stories">
+  <h2>⭐ Реальные истории успеха:</h2>
+  <p>👩‍🏫 Алиса — $300–500/день за 6 недель</p>
+  <p>👨‍💻 Евгений — $25k за 3 месяца</p>
+  <p>👩‍👧 Дарья — $400–500/день с PDF для мам</p>
+</section>
+
+<section class="cta">
+  <h2>🎯 Готов выйти на новый уровень?</h2>
+  <p>Присоединяйся в <b>STEP UP ACADEMY</b> и получи доступ к пошаговому курсу 💥</p>
+  <a class="btn" href="https://t.me/+bLC5p1pgqI45MTY6" target="_blank">👇 ✈️ Перейти в Telegram</a>
+</section>
+
+</body>
+</html>
